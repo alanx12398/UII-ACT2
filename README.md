@@ -1,16 +1,12 @@
 # myapp
 
-A new Flutter project.
+# mi prompt 
+Lenguaje dart flutter nivel principiante, crea una pantalla llamada Mis Ruletas en un solo archivo main.dart. En una columna principal insertar una primera fila con un icono de flecha a la izquierda y un título centrado. Debajo, una lista con tarjetas, cada tarjeta debe tener una fila con un texto a la izquierda y cuatro iconos de colores a la derecha (borrar, editar, play y favorito). Al final de la columna, un botón centrado que diga Crear Ruleta con bordes redondeados y sombreado. Usa colores atractivos con degradados, todo en un solo archivo.
 
-## Getting Started
+# imagen web
+![alt text](image.png)
 
-This project is a starting point for a Flutter application.
+# imagen android
+![alt text](image-1.png)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+![alt text](image-2.png)
